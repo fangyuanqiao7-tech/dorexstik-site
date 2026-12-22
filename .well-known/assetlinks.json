@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.dorexstik.kebunbuah",
+        "sha256_cert_fingerprints": ["3A:5A:19:E5:22:E6:7A:D6:7D:2E:B6:B6:1F:B9:62:32:F6:E8:52:95:43:29:7E:50:47:16:C6:23:3D:0E:FE:2D"]
+      }
+    }]
 
