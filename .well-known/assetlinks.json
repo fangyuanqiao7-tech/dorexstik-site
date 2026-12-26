@@ -1,9 +1,13 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.dorexstik.kebunbuah",
-        "sha256_cert_fingerprints": ["3A:5A:19:E5:22:E6:7A:D6:7D:2E:B6:B6:1F:B9:62:32:F6:E8:52:95:43:29:7E:50:47:16:C6:23:3D:0E:FE:2D"]
-      }
-    }]
-
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dorexstik.kebunbuah",
+      "sha256_cert_fingerprints": [
+        "6F:F9:00:A1:5B:5B:D5:04:21:55:72:9D:D4:31:D5:B3:EE:D9:25:B6:41:CE:F8:A6:5A:8A:F7:8D:CB:C6:A4:D2",
+        "3A:5A:19:E5:22:E6:7A:D6:7D:2E:B6:B6:1F:B9:62:32:F6:E8:52:95:43:29:7E:50:47:16:C6:23:3D:0E:FE:2D"
+      ]
+    }
+  }
+]
